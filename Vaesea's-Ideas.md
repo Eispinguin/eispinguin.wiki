@@ -1,0 +1,28 @@
+<img width="345" height="370" alt="Backflip Final" src="https://github.com/user-attachments/assets/1a434ce7-f2ba-4c9f-9ea7-66b811513d16" />
+
+These ideas haven't really been agreed upon yet and shouldn't be worked on yet.
+
+# Customizability
+## JSON animation and image loading
+Similar to SuperTux Rebuilt, but with an image, frame width, frame height and animated bool being provided there too.
+
+# Levels
+## Objects using JSON to load image
+Uses JSON animation and image loading idea. Would be editable in level editor?
+
+## Sectors
+Same as SuperTux. Would be pretty difficult, but would be worth it.
+
+# Level Editor
+## GUI concept
+<img width="800" height="600" alt="eispinguin-editor" src="https://github.com/user-attachments/assets/fe057ba5-b551-4479-af64-280491c98d89" />
+
+# Other
+## Add-On Support
+This would be good for the player to be able to play more levels outside the main game.
+
+## Mod Support
+Could be easily done with Polymod. This, combined with the already-existing level editor, could be really good.
+
+## HScript Scripting Support
+Same as SuperTux Rebuilt.

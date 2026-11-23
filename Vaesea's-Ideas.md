@@ -10,6 +10,14 @@ Similar to SuperTux Rebuilt, but with an image, frame width, frame height and an
 ## Objects using JSON to load image
 Uses JSON animation and image loading idea. Would be editable in level editor?
 
+## Worlds
+1. Antarctic Rocks
+2. Desert Land
+3. Dark Forest
+4. Beach Isles
+5. Mysterious Jungle
+6. Factory Island
+
 ## Sectors
 Same as SuperTux. Would be pretty difficult, but would be worth it.
 

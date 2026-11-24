@@ -12,7 +12,7 @@ Uses JSON animation and image loading idea. Would be editable in level editor?
 
 ## Worlds
 1. Antarctic Rocks
-2. Desert Land
+2. Desert Sand
 3. Dark Forest
 4. Beach Isles
 5. Mysterious Jungle
@@ -21,9 +21,21 @@ Uses JSON animation and image loading idea. Would be editable in level editor?
 ## Sectors
 Same as SuperTux. Would be pretty difficult, but would be worth it.
 
+## Particles
+Could be stuff like snow, rain, etc
+
+## Liquid
+Would just be a cool decoration for levels, could be stuff like water, lava, acid, etc
+
 # Level Editor
 ## GUI concept
 <img width="800" height="600" alt="eispinguin-editor" src="https://github.com/user-attachments/assets/fe057ba5-b551-4479-af64-280491c98d89" />
+
+> This has been implemented.
+
+# Groundpieces
+## Physics Types
+These could be stuff like ice physics but would be useless otherwise
 
 # Other
 ## Add-On Support

@@ -1,4 +1,4 @@
-<img width="345" height="370" alt="Backflip Final" src="https://github.com/user-attachments/assets/1a434ce7-f2ba-4c9f-9ea7-66b811513d16" />
+<img width="345" height="370" alt="Backflip Final" src="https://avatars.githubusercontent.com/u/159406785?v=4" />
 
 These ideas haven't really been agreed upon yet and shouldn't be worked on yet.
 
@@ -24,8 +24,12 @@ Same as SuperTux. Would be pretty difficult, but would be worth it.
 ## Particles
 Could be stuff like snow, rain, etc
 
+> There is an issue for this now.
+
 ## Liquid
 Would just be a cool decoration for levels, could be stuff like water, lava, acid, etc
+
+> There is an issue for this now.
 
 # Level Editor
 ## GUI concept
